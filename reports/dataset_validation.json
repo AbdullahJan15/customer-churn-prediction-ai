@@ -1,0 +1,14 @@
+{
+  "dataset_file": "Telco-Customer-Churn.csv",
+  "dataset_sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+  "rows": 7043,
+  "columns": 21,
+  "duplicate_customer_ids": 0,
+  "blank_totalcharges": 11,
+  "churn_counts": {
+    "No": 5174,
+    "Yes": 1869
+  },
+  "sample_row_0_predicted_churn_probability": 0.6530273486602035,
+  "sample_row_0_actual_churn": "No"
+}
